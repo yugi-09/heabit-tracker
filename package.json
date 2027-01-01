@@ -5,12 +5,13 @@
   "description": "A monthly habit, sleep, goal and notes planner for every month from 2027 onward, with Supabase Auth accounts and SQLite plans.",
   "type": "module",
   "engines": {
-    "node": ">=22.5.0"
+    "node": "22.x"
   },
   "scripts": {
     "start": "node src/server.js",
     "dev": "node --watch src/server.js",
     "test": "node --test",
+    "build": "node -e \"const fs=require('fs'); for(const file of ['public/index.html','public/app.html']) if(!fs.existsSync(file)) throw new Error('Missing '+file); console.log('Static build ready')\"",
     "deploy:vercel": "vercel --prod"
   },
   "dependencies": {
