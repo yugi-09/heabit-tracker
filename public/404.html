@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Page not found — I'll Do It Now.</title>
+    <meta name="theme-color" content="#f2ecdf" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/css/base.css" />
+    <style>
+      .not-found {
+        display: grid;
+        place-items: center;
+        min-height: 100vh;
+        padding: 32px 20px;
+        background-color: var(--paper);
+        background-image: radial-gradient(rgba(28, 25, 21, 0.085) 0.9px, transparent 1px);
+        background-size: 22px 22px;
+      }
+
+      .not-found-card {
+        width: min(100%, 520px);
+        padding: 36px 34px 32px;
+        background: var(--card);
+        border: 1.5px solid var(--ink);
+        border-radius: var(--radius-xl);
+        box-shadow: 5px 5px 0 var(--ink);
+      }
+
+      .not-found-code {
+        font-family: var(--font-mono);
+        font-size: 11px;
+        font-weight: 500;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        color: var(--coral-deep);
+      }
+
+      .not-found h1 {
+        margin-top: 10px;
+        font-family: var(--font-display);
+        font-size: clamp(34px, 7vw, 52px);
+        font-weight: 800;
+        line-height: 0.98;
+        letter-spacing: -0.045em;
+      }
+
+      .not-found p {
+        margin-top: 14px;
+        font-size: 15px;
+        line-height: 1.55;
+        color: var(--muted);
+      }
+
+      .not-found-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 24px;
+      }
+
+      .not-found a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        height: 44px;
+        padding: 0 18px;
+        font-size: 14px;
+        font-weight: 700;
+        text-decoration: none;
+        border: 1.5px solid var(--ink);
+        border-radius: 12px;
+        box-shadow: var(--shadow-soft);
+        transition:
+          transform 140ms var(--ease-out),
+          box-shadow 140ms var(--ease-out),
+          background 140ms ease;
+      }
+
+      .not-found a:hover {
+        box-shadow: 3px 3px 0 var(--ink);
+        transform: translate(-1px, -1px);
+      }
+
+      .not-found .primary-link {
+        background: var(--coral);
+      }
+
+      .not-found .secondary-link {
+        background: var(--card);
+      }
+
+      .not-found .secondary-link:hover {
+        background: var(--yellow);
+      }
+    </style>
+  </head>
+  <body>
+    <main class="not-found">
+      <div class="not-found-card">
+        <p class="not-found-code">Error 404 · Off the sheet</p>
+        <h1>This page slipped away.</h1>
+        <p>
+          The address you followed isn't part of the planner. Head back to your monthly sheet and
+          keep going — small steps, every single day.
+        </p>
+        <div class="not-found-actions">
+          <a class="primary-link" href="/app">Open my planner</a>
+          <a class="secondary-link" href="/">Go to sign in</a>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

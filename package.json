@@ -1,0 +1,22 @@
+{
+  "name": "ill-do-it-now",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A monthly habit, sleep, goal and notes planner for every month from 2027 onward, with Supabase Auth accounts and SQLite plans.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test",
+    "deploy:vercel": "vercel --prod"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.97.0"
+  },
+  "devDependencies": {
+    "vercel": "^50.0.0"
+  }
+}

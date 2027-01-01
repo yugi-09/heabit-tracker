@@ -1,0 +1,601 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>I'll Do It Now. — Monthly Habit Planner</title>
+    <meta
+      name="description"
+      content="A bold monthly planner for habits, sleep, goals and notes — for every month of 2027 and beyond."
+    />
+    <meta name="theme-color" content="#1c1915" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/css/base.css" />
+    <link rel="stylesheet" href="/css/auth.css" />
+  </head>
+  <body class="auth-page">
+    <a class="skip-link" href="#authMain">Skip to sign in</a>
+
+    <main class="auth-shell">
+      <!-- Showcase ------------------------------------------------------->
+      <section class="showcase" aria-labelledby="showcaseTitle">
+        <div class="showcase-backdrop" aria-hidden="true">
+          <span class="showcase-orbit showcase-orbit-one"></span>
+          <span class="showcase-orbit showcase-orbit-two"></span>
+        </div>
+
+        <header class="showcase-top">
+          <div class="brand brand-on-dark">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M5 12.5l4.3 4.3L19 7"
+                  stroke="currentColor"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </span>
+            <span class="brand-word">
+              <span class="brand-title">I'll Do It Now.</span>
+              <span class="brand-sub">Monthly habit planner</span>
+            </span>
+          </div>
+          <span class="showcase-edition">2027 <span aria-hidden="true">→</span> ∞</span>
+        </header>
+
+        <div class="showcase-copy">
+          <p class="showcase-kicker">
+            <span class="kicker-line" aria-hidden="true"></span>
+            One sheet. Every month. Every day.
+          </p>
+          <h1 class="showcase-title" id="showcaseTitle">
+            I'LL DO IT
+            <span class="title-row">
+              NOW.
+              <svg class="title-spark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <path
+                  d="M24 4v40M4 24h40M9.9 9.9l28.2 28.2M38.1 9.9L9.9 38.1"
+                  stroke="currentColor"
+                  stroke-width="7"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </span>
+          </h1>
+          <p class="showcase-lede">
+            Your habits, sleep, goals and notes on one fearless page. Built for every month of 2027
+            &mdash; and every month after that.
+          </p>
+        </div>
+
+        <div class="showcase-sheet-wrap" aria-hidden="true">
+          <div class="showcase-sheet">
+            <div class="sheet-head">
+              <div class="sheet-meta">
+                <span class="sheet-label">MONTH</span>
+                <span class="sheet-value">JANUARY 2027</span>
+              </div>
+              <div class="sheet-meta">
+                <span class="sheet-label">FOCUS</span>
+                <span class="sheet-value">SHOW UP.</span>
+              </div>
+              <span class="sheet-days">31 DAYS</span>
+            </div>
+
+            <div class="sheet-table">
+              <div class="sheet-row sheet-row-head">
+                <span class="sheet-habit">HABITS / DAYS</span>
+                <i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i>
+              </div>
+              <div class="sheet-row">
+                <span class="sheet-habit">01 &nbsp;Drink 2L water</span>
+                <i class="is-on"><b></b></i><i class="is-on"><b></b></i><i></i><i class="is-on"><b></b></i><i class="is-on"><b></b></i><i class="is-on"><b></b></i><i class="is-on"><b></b></i>
+              </div>
+              <div class="sheet-row">
+                <span class="sheet-habit">02 &nbsp;Read 20 pages</span>
+                <i class="is-on"><b></b></i><i></i><i class="is-on"><b></b></i><i class="is-on"><b></b></i><i></i><i class="is-on"><b></b></i><i class="is-on"><b></b></i>
+              </div>
+              <div class="sheet-row">
+                <span class="sheet-habit">03 &nbsp;Move my body</span>
+                <i class="is-on"><b></b></i><i class="is-on"><b></b></i><i class="is-on"><b></b></i><i></i><i class="is-on is-teal"><b></b></i><i class="is-on"><b></b></i><i class="is-on"><b></b></i>
+              </div>
+              <div class="sheet-row">
+                <span class="sheet-habit">04 &nbsp;Lights out by 11</span>
+                <i></i><i class="is-on"><b></b></i><i class="is-on"><b></b></i><i class="is-on"><b></b></i><i class="is-on"><b></b></i><i></i><i class="is-on"><b></b></i>
+              </div>
+            </div>
+
+            <div class="sheet-foot">
+              <div class="sheet-sleep">
+                <span class="sheet-label">SLEEP</span>
+                <span class="sleep-bar"><i class="sleep-9"></i><i class="sleep-8"></i><i class="sleep-7"></i><i class="sleep-8"></i><i class="sleep-9"></i><i class="sleep-6"></i><i class="sleep-8"></i></span>
+              </div>
+              <span class="sheet-goal"><i></i> 2 of 4 goals</span>
+            </div>
+          </div>
+        </div>
+
+        <ul class="showcase-points" aria-label="Planner highlights">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 3v18M3 12h18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+            </svg>
+            Every month from 2027 onward
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12.5l4.2 4.2L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            Days adapt automatically
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" />
+            </svg>
+            Saves as you go
+          </li>
+        </ul>
+
+        <p class="showcase-foot">No perfect months. Just honest ones.</p>
+      </section>
+
+      <!-- Auth panel ----------------------------------------------------->
+      <section class="auth-panel" id="authMain" aria-label="Account access">
+        <div class="auth-box">
+          <div class="auth-mobile-brand">
+            <div class="brand">
+              <span class="brand-mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M5 12.5l4.3 4.3L19 7"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </span>
+              <span class="brand-word">
+                <span class="brand-title">I'll Do It Now.</span>
+                <span class="brand-sub">Monthly habit planner</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="auth-tabs" role="tablist" aria-label="Account access">
+            <button
+              class="auth-tab is-active"
+              id="tab-login"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              aria-controls="panel-login"
+              tabindex="0"
+            >
+              Log in
+            </button>
+            <button
+              class="auth-tab"
+              id="tab-register"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-register"
+              tabindex="-1"
+            >
+              Create account
+            </button>
+          </div>
+
+          <!-- Log in panel -->
+          <div class="auth-panel-body" id="panel-login" role="tabpanel" aria-labelledby="tab-login">
+            <div class="panel-heading">
+              <h2 id="loginHeading">Welcome back.</h2>
+              <p id="loginSub">Enter your email and we'll pick up right where you left off.</p>
+            </div>
+
+            <div class="notice" id="loginNotice" role="status" aria-live="polite" hidden></div>
+
+            <form id="loginEmailForm" class="auth-form" novalidate>
+              <div class="field" id="loginEmailField">
+                <label for="loginEmail">Email address</label>
+                <div class="input-wrap">
+                  <svg class="field-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <rect x="3" y="5" width="18" height="14" rx="3" stroke="currentColor" stroke-width="1.8" />
+                    <path d="M4 7.5l7.1 5.2a1.5 1.5 0 001.8 0L20 7.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <input
+                    id="loginEmail"
+                    name="email"
+                    type="email"
+                    inputmode="email"
+                    autocomplete="email"
+                    placeholder="you@example.com"
+                    maxlength="254"
+                    required
+                    aria-describedby="loginEmailError"
+                  />
+                </div>
+                <p class="field-error" id="loginEmailError" hidden></p>
+              </div>
+
+              <button class="btn-primary" type="submit" id="loginContinueBtn">
+                <span class="spinner" aria-hidden="true" hidden></span>
+                <span class="btn-label">Continue</span>
+                <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12h13M13 6.5l5.5 5.5-5.5 5.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </form>
+
+            <form id="loginPasswordForm" class="auth-form" novalidate hidden>
+              <div class="account-chip">
+                <span class="avatar" id="loginAvatar" aria-hidden="true">Y</span>
+                <span class="account-text">
+                  <span class="account-hi" id="loginGreeting">Welcome back!</span>
+                  <span class="account-email" id="loginEmailDisplay"></span>
+                </span>
+                <button class="text-btn" type="button" id="changeEmailBtn">Change</button>
+              </div>
+
+              <div class="field" id="loginPasswordField">
+                <label for="loginPassword">Password</label>
+                <div class="input-wrap has-toggle">
+                  <svg class="field-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <rect x="5" y="10.5" width="14" height="9.5" rx="2.6" stroke="currentColor" stroke-width="1.8" />
+                    <path d="M8 10.5V8a4 4 0 018 0v2.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                    <circle cx="12" cy="15.3" r="1.3" fill="currentColor" />
+                  </svg>
+                  <input
+                    id="loginPassword"
+                    name="password"
+                    type="password"
+                    autocomplete="current-password"
+                    placeholder="Enter your password"
+                    maxlength="128"
+                    required
+                    aria-describedby="loginPasswordError"
+                  />
+                  <button
+                    class="pw-toggle"
+                    type="button"
+                    data-target="loginPassword"
+                    aria-label="Show password"
+                    aria-pressed="false"
+                  >
+                    <svg class="icon-eye" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                      <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8" />
+                    </svg>
+                    <svg class="icon-eye-off" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M4 4l16 16M9.9 6A9.7 9.7 0 0112 5.5c6 0 9.5 6.5 9.5 6.5a17 17 0 01-2.8 3.6M6.2 7.8A17.2 17.2 0 002.5 12S6 18.5 12 18.5c1.2 0 2.3-.2 3.3-.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      <path d="M10 10a2.8 2.8 0 004 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                    </svg>
+                  </button>
+                </div>
+                <p class="field-error" id="loginPasswordError" hidden></p>
+              </div>
+
+              <div class="forgot-row">
+                <button class="text-btn" type="button" id="forgotPasswordBtn">Forgot password?</button>
+              </div>
+
+              <button class="btn-primary" type="submit" id="loginSubmitBtn">
+                <span class="spinner" aria-hidden="true" hidden></span>
+                <span class="btn-label">Log in</span>
+                <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12h13M13 6.5l5.5 5.5-5.5 5.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </form>
+
+            <p class="auth-alt">
+              <span id="loginAltText">New to the planner?</span>
+              <button class="link-btn" type="button" id="goRegister">Create an account</button>
+            </p>
+          </div>
+
+          <!-- Register panel -->
+          <div class="auth-panel-body" id="panel-register" role="tabpanel" aria-labelledby="tab-register" hidden>
+            <div class="panel-heading">
+              <h2>Make this year yours.</h2>
+              <p>Create your account. It takes less than a minute.</p>
+            </div>
+
+            <div class="notice" id="registerNotice" role="status" aria-live="polite" hidden></div>
+
+            <form id="registerForm" class="auth-form" novalidate>
+              <div class="field" id="registerNameField">
+                <label for="registerName">Full name</label>
+                <div class="input-wrap">
+                  <svg class="field-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <circle cx="12" cy="8" r="3.6" stroke="currentColor" stroke-width="1.8" />
+                    <path d="M5 20c.8-3.6 3.5-5.4 7-5.4s6.2 1.8 7 5.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                  </svg>
+                  <input
+                    id="registerName"
+                    name="name"
+                    type="text"
+                    autocomplete="name"
+                    placeholder="Your name"
+                    maxlength="60"
+                    required
+                    aria-describedby="registerNameError"
+                  />
+                </div>
+                <p class="field-error" id="registerNameError" hidden></p>
+              </div>
+
+              <div class="field" id="registerEmailField">
+                <label for="registerEmail">Email address</label>
+                <div class="input-wrap">
+                  <svg class="field-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <rect x="3" y="5" width="18" height="14" rx="3" stroke="currentColor" stroke-width="1.8" />
+                    <path d="M4 7.5l7.1 5.2a1.5 1.5 0 001.8 0L20 7.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <input
+                    id="registerEmail"
+                    name="email"
+                    type="email"
+                    inputmode="email"
+                    autocomplete="email"
+                    placeholder="you@example.com"
+                    maxlength="254"
+                    required
+                    aria-describedby="registerEmailError"
+                  />
+                </div>
+                <p class="field-error" id="registerEmailError" hidden></p>
+              </div>
+
+              <div class="field" id="registerPasswordField">
+                <div class="label-row">
+                  <label for="registerPassword">Password</label>
+                  <span class="label-hint">8+ characters</span>
+                </div>
+                <div class="input-wrap has-toggle">
+                  <svg class="field-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <rect x="5" y="10.5" width="14" height="9.5" rx="2.6" stroke="currentColor" stroke-width="1.8" />
+                    <path d="M8 10.5V8a4 4 0 018 0v2.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                    <circle cx="12" cy="15.3" r="1.3" fill="currentColor" />
+                  </svg>
+                  <input
+                    id="registerPassword"
+                    name="password"
+                    type="password"
+                    autocomplete="new-password"
+                    placeholder="Create a password"
+                    maxlength="128"
+                    required
+                    aria-describedby="registerPasswordError"
+                  />
+                  <button
+                    class="pw-toggle"
+                    type="button"
+                    data-target="registerPassword"
+                    aria-label="Show password"
+                    aria-pressed="false"
+                  >
+                    <svg class="icon-eye" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                      <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8" />
+                    </svg>
+                    <svg class="icon-eye-off" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M4 4l16 16M9.9 6A9.7 9.7 0 0112 5.5c6 0 9.5 6.5 9.5 6.5a17 17 0 01-2.8 3.6M6.2 7.8A17.2 17.2 0 002.5 12S6 18.5 12 18.5c1.2 0 2.3-.2 3.3-.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      <path d="M10 10a2.8 2.8 0 004 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                    </svg>
+                  </button>
+                </div>
+                <p class="field-error" id="registerPasswordError" hidden></p>
+              </div>
+
+              <div class="field" id="registerConfirmField">
+                <label for="registerConfirm">Confirm password</label>
+                <div class="input-wrap has-toggle">
+                  <svg class="field-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <rect x="5" y="10.5" width="14" height="9.5" rx="2.6" stroke="currentColor" stroke-width="1.8" />
+                    <path d="M8 10.5V8a4 4 0 018 0v2.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                    <circle cx="12" cy="15.3" r="1.3" fill="currentColor" />
+                  </svg>
+                  <input
+                    id="registerConfirm"
+                    name="confirmPassword"
+                    type="password"
+                    autocomplete="new-password"
+                    placeholder="Type it once more"
+                    maxlength="128"
+                    required
+                    aria-describedby="registerConfirmError"
+                  />
+                  <button
+                    class="pw-toggle"
+                    type="button"
+                    data-target="registerConfirm"
+                    aria-label="Show password confirmation"
+                    aria-pressed="false"
+                  >
+                    <svg class="icon-eye" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                      <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8" />
+                    </svg>
+                    <svg class="icon-eye-off" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M4 4l16 16M9.9 6A9.7 9.7 0 0112 5.5c6 0 9.5 6.5 9.5 6.5a17 17 0 01-2.8 3.6M6.2 7.8A17.2 17.2 0 002.5 12S6 18.5 12 18.5c1.2 0 2.3-.2 3.3-.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      <path d="M10 10a2.8 2.8 0 004 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                    </svg>
+                  </button>
+                </div>
+                <p class="field-error" id="registerConfirmError" hidden></p>
+              </div>
+
+              <button class="btn-primary" type="submit" id="registerSubmitBtn">
+                <span class="spinner" aria-hidden="true" hidden></span>
+                <span class="btn-label">Create my account</span>
+                <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12h13M13 6.5l5.5 5.5-5.5 5.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </form>
+
+            <p class="auth-alt">
+              <span>Already have an account?</span>
+              <button class="link-btn" type="button" id="goLogin">Log in</button>
+            </p>
+          </div>
+
+          <!-- OTP verification panel -->
+          <div class="auth-panel-body" id="otpPanel" role="tabpanel" hidden>
+            <div class="panel-heading">
+              <h2 id="otpHeading">Enter your 6-digit code.</h2>
+              <p id="otpSub">We sent a verification code to your email.</p>
+            </div>
+
+            <div class="notice" id="otpNotice" role="status" aria-live="polite" hidden></div>
+            <p class="otp-email" id="otpEmail"></p>
+
+            <form id="otpForm" class="auth-form" novalidate>
+              <div class="field" id="otpTokenField">
+                <label for="otpToken">6-digit code</label>
+                <div class="input-wrap">
+                  <input
+                    id="otpToken"
+                    name="token"
+                    type="text"
+                    inputmode="numeric"
+                    autocomplete="one-time-code"
+                    placeholder="123456"
+                    maxlength="6"
+                    pattern="[0-9]{6}"
+                    required
+                    aria-describedby="otpTokenError"
+                  />
+                </div>
+                <p class="field-error" id="otpTokenError" hidden></p>
+              </div>
+
+              <button class="btn-primary" type="submit" id="otpVerifyBtn">
+                <span class="spinner" aria-hidden="true" hidden></span>
+                <span class="btn-label">Verify code</span>
+              </button>
+            </form>
+
+            <div class="otp-actions">
+              <button class="text-btn" type="button" id="resendOtpBtn" disabled>
+                <span id="otpResendLabel">Resend code</span>
+              </button>
+              <button class="link-btn" type="button" id="otpBackBtn">Back</button>
+            </div>
+          </div>
+
+          <!-- Recovery password panel -->
+          <div class="auth-panel-body" id="recoveryPasswordPanel" role="tabpanel" hidden>
+            <div class="panel-heading">
+              <h2>Set a new password.</h2>
+              <p>Choose a new password for your account.</p>
+            </div>
+
+            <div class="notice" id="recoveryPasswordNotice" role="status" aria-live="polite" hidden></div>
+
+            <form id="recoveryPasswordForm" class="auth-form" novalidate>
+              <div class="field" id="recoveryNewPasswordField">
+                <label for="recoveryNewPassword">New password</label>
+                <div class="input-wrap has-toggle">
+                  <input
+                    id="recoveryNewPassword"
+                    name="newPassword"
+                    type="password"
+                    autocomplete="new-password"
+                    placeholder="Create a new password"
+                    maxlength="128"
+                    required
+                    aria-describedby="recoveryNewPasswordError"
+                  />
+                  <button
+                    class="pw-toggle"
+                    type="button"
+                    data-target="recoveryNewPassword"
+                    aria-label="Show new password"
+                    aria-pressed="false"
+                  >
+                    <svg class="icon-eye" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                      <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8" />
+                    </svg>
+                    <svg class="icon-eye-off" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M4 4l16 16M9.9 6A9.7 9.7 0 0112 5.5c6 0 9.5 6.5 9.5 6.5a17 17 0 01-2.8 3.6M6.2 7.8A17.2 17.2 0 002.5 12S6 18.5 12 18.5c1.2 0 2.3-.2 3.3-.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                    </svg>
+                  </button>
+                </div>
+                <p class="field-error" id="recoveryNewPasswordError" hidden></p>
+              </div>
+
+              <div class="field" id="recoveryConfirmField">
+                <label for="recoveryConfirm">Confirm new password</label>
+                <div class="input-wrap has-toggle">
+                  <input
+                    id="recoveryConfirm"
+                    name="confirmPassword"
+                    type="password"
+                    autocomplete="new-password"
+                    placeholder="Type it once more"
+                    maxlength="128"
+                    required
+                    aria-describedby="recoveryConfirmError"
+                  />
+                  <button
+                    class="pw-toggle"
+                    type="button"
+                    data-target="recoveryConfirm"
+                    aria-label="Show password confirmation"
+                    aria-pressed="false"
+                  >
+                    <svg class="icon-eye" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                      <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8" />
+                    </svg>
+                    <svg class="icon-eye-off" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M4 4l16 16M9.9 6A9.7 9.7 0 0112 5.5c6 0 9.5 6.5 9.5 6.5a17 17 0 01-2.8 3.6M6.2 7.8A17.2 17.2 0 002.5 12S6 18.5 12 18.5c1.2 0 2.3-.2 3.3-.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                    </svg>
+                  </button>
+                </div>
+                <p class="field-error" id="recoveryConfirmError" hidden></p>
+              </div>
+
+              <button class="btn-primary" type="submit" id="recoveryPasswordSubmitBtn">
+                <span class="spinner" aria-hidden="true" hidden></span>
+                <span class="btn-label">Update password</span>
+              </button>
+            </form>
+
+            <div class="otp-actions">
+              <button class="link-btn" type="button" id="recoveryBackBtn">Back to log in</button>
+            </div>
+          </div>
+        </div>
+
+        <p class="auth-privacy">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="5" y="10.5" width="14" height="9.5" rx="2.6" stroke="currentColor" stroke-width="1.8" />
+            <path d="M8 10.5V8a4 4 0 018 0v2.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+          Your account is secured by Supabase Auth; monthly plans stay in the planner's SQLite database.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer" aria-label="Creator details">
+      <div class="site-footer-inner">
+        <p>© 2027 PILAKA YUGANDHAR. All rights reserved.</p>
+        <nav class="site-footer-links" aria-label="Contact and social links">
+          <a href="https://www.linkedin.com/in/pilaka-yugandhar-32a659457" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/yugi-09" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="mailto:pilakayugandhar.090@gmail.com">Email</a>
+          <a href="tel:+918498896481">+91 8498896481</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script type="module" src="/js/auth.js"></script>
+  </body>
+</html>
