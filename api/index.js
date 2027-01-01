@@ -1,4 +1,4 @@
-import { createApp } from '../src/app.js';
+import { createApp } from '../src/application.js';
 import { createSupabasePlanStore } from '../src/supabase-plan-store.js';
 
 const supabaseUrl = process.env.SUPABASE_URL;
